@@ -27,4 +27,14 @@ bin/
 .vscode/
 
 ### Mac OS ###
+.DS_Store.idea/
+*.iml
+out/
+*.class
+.DS_Store
+
+.idea/
+*.iml
+out/
+*.class
 .DS_Store
